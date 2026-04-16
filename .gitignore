@@ -10,8 +10,6 @@ scraper/.env.example
 # Scraper data files
 scraper/*.txt
 
-
-
 # Python virtual environment
 .venv/
 venv/
