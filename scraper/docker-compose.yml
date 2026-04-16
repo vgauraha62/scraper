@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  scraper-api:
+    build: ..
+    container_name: proxy-scraper-v2
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./logs:/app/logs
+    env_file:
+      - .env

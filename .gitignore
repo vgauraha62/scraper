@@ -1,0 +1,48 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.example
+scraper/.env
+scraper/.env.*.local
+scraper/.env.example
+
+# Scraper data files
+scraper/*.txt
+
+
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Outputs
+outputs_scraper/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.pid

@@ -1,0 +1,29 @@
+# Run this command to install the module:
+npm install proxifly
+
+
+// ESM
+import Proxifly from 'proxifly';
+
+// CommonJS
+const Proxifly = require('proxifly');
+
+// Fetch proxies with your desired options:
+proxifly.getProxy({
+  protocol: 'http', // http | socks4 | socks5
+  anonymity: 'elite', // transparent | anonymous | elite
+  country: 'US', // ISO country code
+  https: true, // true | false
+  format: 'json', // json | text
+  quantity: 1, // 1 - 20
+})
+.then(proxy => {
+  console.log('Proxies:', proxy);
+})
+.catch(e => {
+  console.error(e);
+})
+
+
+`````
+curl -sL https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/socks5/data.txt -o socks5.txt

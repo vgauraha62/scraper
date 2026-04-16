@@ -1,0 +1,9 @@
+# data flow
+
+[Client] -> [FastAPI Endpoint] -> [Scraper Logic] -> [Proxy Rotator] -> [Proxy Client] -> [Target]
+                                     ↓                      ↓
+                               [BS4 Parser]          [SOCKS5 Pool]
+
+
+
+

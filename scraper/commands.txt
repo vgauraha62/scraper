@@ -1,0 +1,33 @@
+# run as background service
+docker run -d --name my-scraper-service my-scraper
+
+#run
+docker run --rm my-scraper
+
+
+
+docker run --rm -d --name test-scraper -p 8001:8000 scraper-api-v2 2>&1  
+
+
+```
+NEWEST
+
+Docker:
+
+     1 cd scraper
+     2 docker build -t scraper-api-v2 -f Dockerfile ..
+     3 docker run --rm -p 8000:8000 scraper-api-v2
+    
+
+# Test by echoing an environment variablele
+docker run --rm --env-file .env.example scraper-api-v2 env | grep PROXY
+
+````
+proxy server test
+curl -v --connect-timeout 10 -x socks5://myuser:mypass@192.168.1.50:1080 https://google.com
+
+*   Trying 192.168.1.50:1080...
+* ipv4 connect timeout after 10000ms, move on!
+* Failed to connect to 192.168.1.50 port 1080 after 10002 ms: Timeout was reached
+* Closing connection
+curl: (28) Failed to connect to 192.168.1.50 port 1080 after 10002 ms: Timeout was reached
